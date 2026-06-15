@@ -1,0 +1,32 @@
+# === Model weights (quá nặng để push, ~190MB) ===
+weights/
+
+# === Dữ liệu cá nhân ===
+DATA/
+
+# === Files tự sinh bởi hệ thống ===
+face_index.bin
+name_map.pkl
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.env/
+*.egg-info/
+dist/
+build/
+
+# === IDE ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# === OS ===
+.DS_Store
+Thumbs.db

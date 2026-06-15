@@ -1,0 +1,8 @@
+opencv-python
+numpy
+onnxruntime
+faiss-cpu
+
+# Để dùng GPU (CUDA), thay 2 dòng trên bằng:
+# onnxruntime-gpu
+# faiss-gpu
